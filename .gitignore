@@ -1,0 +1,38 @@
+
+---
+
+# ✅ **.gitignore (Go + Gin + GORM)**
+
+```gitignore
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+/todo-app
+
+# Go build folders
+/bin
+/pkg
+
+# Dependency directories
+vendor/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor config
+.vscode/
+.idea/
+*.swp
+*.swo
